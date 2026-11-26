@@ -19,7 +19,7 @@ public class MeshData
         Triangles = new int[(meshWidth - 1) * (meshHeight - 1) * 6];
         VertexIndex = 0;
         TriangleIndex = 0;
-    }
+    }   
 
     /// <summary>
     /// x, y, z are the world position of the vertex
